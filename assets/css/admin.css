@@ -1,0 +1,60 @@
+.hot-price-wrap .hp-tiles {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 16px;
+	margin: 20px 0;
+}
+
+.hot-price-wrap .hp-tile {
+	background: #fff;
+	border: 1px solid #e2e4e7;
+	border-radius: 6px;
+	padding: 16px 18px;
+	box-shadow: 0 1px 2px rgba(0,0,0,.04);
+}
+
+.hot-price-wrap .hp-tile-label {
+	font-size: 12px;
+	color: #666;
+	text-transform: uppercase;
+	letter-spacing: .04em;
+}
+
+.hot-price-wrap .hp-tile-value {
+	font-size: 28px;
+	font-weight: 600;
+	margin-top: 6px;
+	color: #1d2327;
+}
+
+.hot-price-wrap .hp-tile-value.hp-tile-small {
+	font-size: 14px;
+	font-weight: 500;
+}
+
+.hot-price-wrap .hp-tile-link {
+	display: inline-block;
+	margin-top: 10px;
+	font-size: 12px;
+}
+
+.hp-status {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: .04em;
+	background: #ddd;
+	color: #333;
+}
+.hp-status-pending  { background: #f1f4ff; color: #2a4ce6; }
+.hp-status-applied  { background: #e7f7ec; color: #1f7a35; }
+.hp-status-rejected { background: #fdecea; color: #9b2018; }
+.hp-status-expired  { background: #f6e7d4; color: #8a5a14; }
+
+#hp-test-ebay-result,
+#hp-scan-now-result {
+	margin-left: 10px;
+	font-size: 13px;
+}
